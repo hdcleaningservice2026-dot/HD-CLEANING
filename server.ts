@@ -596,9 +596,9 @@ async function startServer() {
 
   app.use(vite.middlewares);
 
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`H&D House Cleaning Services server running on http://localhost:${PORT}`);
+    console.log(`H&D House Cleaning Services server running on port ${PORT}`);
   });
 }
 

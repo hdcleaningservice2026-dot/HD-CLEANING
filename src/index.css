@@ -1,11 +1,13 @@
 @import "tailwindcss";
 
 @layer base {
+  html, body, * {
+    font-family: 'Poppins', sans-serif;
+  }
   html {
     scroll-behavior: smooth;
   }
   body {
-    font-family: 'Poppins', sans-serif;
     -webkit-font-smoothing: antialiased;
   }
 }
