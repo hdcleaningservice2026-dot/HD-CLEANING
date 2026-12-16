@@ -1,0 +1,6 @@
+{
+  "name": "H&D House Cleaning Services Surat",
+  "description": "Professional home, office and deep cleaning services in Surat, Gujarat. Spotless cleaning for residential and commercial spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
